@@ -15,7 +15,7 @@ app.use(express.json({ limit: '100kb' }));
 app.use('/auth', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20 }), authRouter);
 
 app.get('/', (req, res) => {
-  res.json({ status: 'ok' });
+  res.json({ message: 'Notes API is running' });
 });
 
 app.use('/notes', notesRouter);
